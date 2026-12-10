@@ -1,0 +1,15 @@
+fastapi>=0.115,<1
+sqlalchemy>=2.0.40,<2.1
+pydantic>=2.11,<3
+uvicorn>=0.34,<1
+email-validator>=2.2,<3
+defusedxml>=0.7.1,<1
+huggingface-hub>=2.6,<3
+model2vec>=0.12.1,<0.13
+numpy>=2,<3
+pypdf>=7.3,<8
+reportlab>=4,<5
+python-docx>=1.2,<2
+httpx>=0.28,<1
+cryptography>=44,<48
+playwright>=1.65.3,<2
